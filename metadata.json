@@ -1,0 +1,5 @@
+{
+  "name": "AI Research Summarizer",
+  "description": "An AI-powered Chrome extension that summarizes the content of the current web page with a single click using the Gemini API.",
+  "requestFramePermissions": []
+}
